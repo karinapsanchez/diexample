@@ -1,11 +1,11 @@
 package guru.springframework.diexample.repositories;
 
-import guru.springframework.diexample.database.DiDataStore;
+import guru.springframework.diexample.database.DataStore;
 
-public class DiRepo {
+public class DiRepoImpl implements Repo{
 
-    private DiDataStore store;
-    public DiRepo(DiDataStore store){
+    private DataStore store;
+    public DiRepoImpl(DataStore store){
         this.store = store;
     }
 
