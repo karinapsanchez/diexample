@@ -1,8 +1,9 @@
 package guru.springframework.diexample.service;
 
-import guru.springframework.diexample.repositories.DiRepoImpl;
 import guru.springframework.diexample.repositories.Repo;
+import org.springframework.stereotype.Component;
 
+@Component
 public class DiServiceImpl implements DiService{
 
     private Repo repo;
